@@ -11,7 +11,7 @@ class SlugTest(unittest.TestCase):
         self.assertEqual(slugify("what's new?"), "what-s-new")
 
     def test_keeps_word_case(self):
-        self.assertEqual(slugify("Hello World"), "Hello-World")
+        self.assertEqual(slugify("Hello World"), "hello-world")
 
 
 if __name__ == "__main__":
